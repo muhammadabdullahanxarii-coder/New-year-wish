@@ -1,0 +1,122 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Rawan, a new chapter</title>
+<meta name="claude:search" content="An animated New Year 2027 surprise for Rawan: a sealed opening, a night sky from Pakistan's mountains to Egypt's pyramids, rising lanterns, flip cards and fireworks that spell her name.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=DM+Sans:wght@400;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0a24;--ink:#fff6ea;--muted:#c9c4e4;--gold:#ffd27d;--rose:#ff8fb8;--card:#ffffff12}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(#0b0a24,#2a1650 45%,#0b0a24);color:var(--ink);font:16px/1.85 'DM Sans',sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+main{max-width:720px;margin:auto;padding-block:30px 60px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));text-align:center}
+h1{font:400 clamp(96px,30vw,190px)/1.15 'Great Vibes',cursive;margin:0;background:linear-gradient(100deg,var(--gold),var(--rose),#b9a5ff,var(--gold));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;padding:0 8px}
+@keyframes shine{to{background-position:250% 0}}
+h2{font:italic 500 32px/1.25 'Playfair Display',serif;color:var(--gold);margin:72px 0 16px}
+.arabic{font-size:28px;color:var(--gold)}
+.scene{width:100%;height:auto;margin:20px 0 0}
+.trail{stroke-dasharray:4 9;animation:run 1.6s linear infinite}
+@keyframes run{to{stroke-dashoffset:-26}}
+#count strong{display:block;font:500 46px 'Playfair Display',serif;font-variant-numeric:tabular-nums;text-shadow:0 0 24px var(--rose)}
+.glass{background:var(--card);border:1px solid #ffffff26;border-radius:28px;padding:26px 22px;box-shadow:0 0 50px #8a5cff33}
+.glass p{margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;perspective:900px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.flip{background:none;border:0;padding:0}
+.in{display:grid;height:100%;transform-style:preserve-3d;transition:transform .7s}
+.in>span{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;border:1px solid #ffffff30;padding:18px 12px;min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px}
+.f{background:linear-gradient(150deg,#4b2a86,#a0336f)}.f b{font-size:44px}.f small{color:var(--muted);font-size:12px}
+.k{background:linear-gradient(150deg,#ffe1a8,#ffb3cd);color:#2a1650;font-size:14px;line-height:1.6;transform:rotateY(180deg)}
+.flip[aria-pressed=true] .in{transform:rotateY(180deg)}
+.big{margin-top:24px;border:0;border-radius:99px;padding:18px 30px;background:linear-gradient(100deg,var(--gold),var(--rose));color:#2a1650;font-weight:600;font-size:17px;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px #ff8fb822,0 0 40px var(--rose);transform:scale(1.04)}}
+#gate{position:fixed;inset:0;z-index:5;background:radial-gradient(circle,#3a1d6b,#0b0a24 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;transition:opacity .9s,transform .9s}
+#gate.gone{opacity:0;transform:scale(1.5);pointer-events:none}
+#gate .env{font-size:110px;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-14px) rotate(-5deg)}}
+.lantern{position:fixed;bottom:-70px;z-index:1;width:26px;height:36px;border-radius:12px 12px 8px 8px;background:radial-gradient(circle at 50% 70%,#fff3c4,#ff9d4d);box-shadow:0 0 28px #ffae5a;opacity:.55;animation:rise linear infinite;pointer-events:none}
+@keyframes rise{to{transform:translate(40px,-120vh)}}
+#secret{font:italic 500 23px/1.7 'Playfair Display',serif;color:var(--gold)}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.pick{border:1px solid var(--gold);background:#ffffff14;border-radius:99px;padding:13px 24px;font-weight:600;transition:transform .25s}
+.pick:active{transform:scale(.92)}
+.stage{position:relative;min-height:150px;align-content:center}
+.slot{font:italic 500 22px/1.5 'Playfair Display',serif;min-height:68px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.lantern{display:none}}
+</style>
+<div id="gate"><div class="env" aria-hidden="true">💌</div><div>Something travelled from Pakistan to Egypt<br>just for you, Rawan.</div><button type="button" class="big" id="open">Break the seal ✨</button></div>
+<canvas id="sky"></canvas>
+<main>
+<div>Happy New Year 2027</div>
+<h1>Rawan</h1>
+<div class="arabic" lang="ar" dir="rtl">كل سنة وأنتِ طيبة يا روان</div>
+<svg class="scene" viewBox="0 0 700 260" role="img" aria-label="A light travelling from mountains in Pakistan to pyramids in Egypt">
+<path class="trail" d="M555 150 Q350 -40 130 120" fill="none" stroke="#ffd27d" stroke-width="3"/>
+<circle r="8" fill="#fff6ea"><animateMotion dur="4s" repeatCount="indefinite" path="M555 150 Q350 -40 130 120"/></circle>
+<path d="M400 220 L500 120 L545 165 L590 90 L700 220Z" fill="#6a4bb0"/><path d="M566 130 L590 90 L615 120 L598 115 L588 128 L578 118Z" fill="#fff6ea"/>
+<path d="M20 220 L110 110 L200 220Z" fill="#e0a85c"/><path d="M110 110 L200 220 L140 220Z" fill="#b97f42"/><path d="M160 220 L215 155 L270 220Z" fill="#c99150"/>
+<rect y="220" width="700" height="4" fill="#ffd27d" opacity=".5"/>
+<g fill="#c9c4e4" font-size="24" text-anchor="middle"><text x="140" y="254">Egypt</text><text x="560" y="254">Pakistan</text></g></svg>
+<div id="count">Midnight in Egypt: 1 January 2027</div>
+<p>A new year, a fresh page, and a little reminder that the best conversations are often the unexpected ones.</p>
+<h2>Some chats become lovely little memories.</h2><div class="glass">
+    <p>Hey Rawan, Happy New Year 2027! ✨</p>
+    <p>It’s funny how a conversation can travel across countries and still feel so easy. Between random questions, playful teasing, translation surprises and our little language exchanges, you’ve made these chats genuinely entertaining.</p>
+    <p>From Pakistan to Egypt, it’s been nice getting small glimpses of your world — and sharing a little of mine too. I hope the year ahead brings you fresh inspiration, happy surprises and plenty of reasons to laugh.</p>
+    <p>Keep being curious, creative and cheerfully mischievous. Those little things make you wonderfully you.</p>
+  </div>
+<h2>A mind full of colours.</h2><div class="grid"><button type="button" class="flip" aria-pressed="false"><span class="in"><span class="f"><b aria-hidden="true">🎨</b>The artist<small>tap to flip</small></span><span class="k">May your love for drawing and graphic design turn into a year full of ideas worth bringing to life.</span></span></button><button type="button" class="flip" aria-pressed="false"><span class="in"><span class="f"><b aria-hidden="true">💻</b>The explorer<small>tap to flip</small></span><span class="k">From art to programming languages — may you always have the freedom to explore what fascinates you.</span></span></button><button type="button" class="flip" aria-pressed="false"><span class="in"><span class="f"><b aria-hidden="true">🌍</b>The curious one<small>tap to flip</small></span><span class="k">Keep asking questions, learning new things and looking at the world from your own interesting angle.</span></span></button><button type="button" class="flip" aria-pressed="false"><span class="in"><span class="f"><b aria-hidden="true">😂</b>The fun one<small>tap to flip</small></span><span class="k">More jokes, funny misunderstandings and those moments when even a simple chat turns into laughter.</span></span></button></div>
+<h2>Make room for beautiful things.</h2><div class="glass"><p>May your exams go smoothly and your hard work bring results you feel proud of. May you find time for your art, discover new skills, and keep enjoying the things that make you feel inspired.</p><p>And may there be good people, good energy and a lot of genuinely happy moments along the way.</p></div>
+<h2>Different countries, different languages — and still, a good laugh needs no translation.</h2>
+<h2>Round 1: the food debate 🍛</h2>
+<div class="glass"><p>Pick the winner. Choose carefully.</p><div class="row"><button type="button" class="pick" data-r="Biryani! Excellent taste. Pakistan is proud of you 🇵🇰">Biryani</button><button type="button" class="pick" data-r="Koshari! Egypt wins this round… but I demand a rematch 🇪🇬">Koshari</button></div><p id="food" aria-live="polite"></p></div>
+<h2>Round 2: your 2027 fortune 🔮</h2>
+<div class="glass"><p id="fortune" class="slot" aria-live="polite">✨ ✨ ✨</p><button type="button" class="pick" id="spin">Spin my fortune</button></div>
+<h2>Round 3: a very serious question 🧐</h2>
+<div class="glass"><p>Will you stay mischievous in 2027?</p><div class="row stage"><button type="button" class="pick" id="yes">Yes 😌</button><button type="button" class="pick" id="no">No</button></div><p id="ans" aria-live="polite"></p></div>
+<h2>Here's to your brightest chapter yet.</h2><p>Stay creative. Stay curious. Keep that playful spark. Wishing you a peaceful, exciting and beautiful 2027, Rawan. May it be kind to you in all the ways that matter.</p>
+<button type="button" class="big" id="boom">Light up the sky 🎆</button>
+<p id="secret" hidden>P.S. I hope 2027 brings us even more fun conversations, new things to learn from each other, and plenty of reasons to laugh. 🌙</p>
+</main>
+<script>
+const $=id=>document.getElementById(id),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const c=$('sky'),x=c.getContext('2d');let W,H,bits=[],running=false;
+function size(){const d=devicePixelRatio||1;W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
+addEventListener('resize',size);size();
+const cols=['#ffd27d','#ff8fb8','#b9a5ff','#8fe3ff','#fff6ea'];
+function loop(){x.clearRect(0,0,W,H);
+ bits=bits.filter(b=>--b.life>0);
+ for(const b of bits){
+  if(b.tx!==undefined){b.x+=(b.tx-b.x)*.07;b.y+=(b.ty-b.y)*.07}else{b.vy+=.04;b.vx*=.98;b.vy*=.98;b.x+=b.vx;b.y+=b.vy}
+  x.globalAlpha=Math.min(1,b.life/40);x.fillStyle=b.c;x.beginPath();x.arc(b.x,b.y,b.r,0,7);x.fill()}
+ if(bits.length)requestAnimationFrame(loop);else running=false}
+function start(){if(!running){running=true;loop()}}
+function burst(px,py){if(calm)return;const col=cols[Math.random()*5|0];for(let i=0;i<70;i++){const a=Math.random()*6.283,v=1+Math.random()*5;bits.push({x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:2,c:col,life:60+Math.random()*40})}start()}
+function show(n){for(let i=0;i<n;i++)setTimeout(()=>burst(W*(.1+Math.random()*.8),H*(.1+Math.random()*.5)),i*280)}
+function spell(){if(calm)return;const o=document.createElement('canvas');o.width=W;o.height=H;const g=o.getContext('2d');
+ g.font=Math.min(W*.3,200)+"px 'Great Vibes',cursive";g.textAlign='center';g.textBaseline='middle';g.fillText('Rawan',W/2,H*.4);
+ const d=g.getImageData(0,0,o.width,o.height).data;
+ for(let py=0;py<o.height;py+=4)for(let px=0;px<o.width;px+=4)if(d[(py*o.width+px)*4+3]>128)bits.push({x:Math.random()*W,y:H,tx:px,ty:py,r:1.8,c:cols[Math.random()*2|0],life:240});
+ start()}
+$('open').onclick=()=>{$('gate').classList.add('gone');setTimeout(()=>$('gate').remove(),950);show(6)};
+$('boom').onclick=()=>{$('secret').hidden=false;spell();setTimeout(()=>show(10),2600);$('secret').scrollIntoView({block:'nearest'})};
+addEventListener('click',e=>{if(!e.target.closest('button'))burst(e.clientX,e.clientY)});
+document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
+for(let i=0;i<9;i++){const l=document.createElement('i');l.className='lantern';l.style.left=(i*11+3)+'%';l.style.animationDuration=(14+Math.random()*14)+'s';l.style.animationDelay=(-Math.random()*20)+'s';document.body.appendChild(l)}
+const pop=el=>{const r=el.getBoundingClientRect();burst(r.left+r.width/2,r.top)};
+document.querySelectorAll('.pick[data-r]').forEach(b=>b.onclick=()=>{$('food').textContent=b.dataset.r;pop(b)});
+const fortunes=['Exams: defeated. You walk out smiling 📚','A drawing of yours turns out even better than you imagined 🎨','You will laugh at a translation mistake. Probably mine 😂','Very good food is heading your way 🍰','Your code runs on the first try. A true miracle 💻','Someone will lose a food debate to you 🏆'];
+let last=-1;
+$('spin').onclick=function(){const btn=this;btn.disabled=true;let n=0;const t=setInterval(()=>{let i;do{i=Math.random()*fortunes.length|0}while(i===last);last=i;$('fortune').textContent=fortunes[i];if(++n>(calm?0:14)){clearInterval(t);btn.disabled=false;btn.textContent='Spin again';pop(btn)}},90)};
+const lines=['Nope, try again 😜','Too slow!','The button disagrees','Are you sure? 🤨','Okay, it gave up. Only "Yes" is left 😌'];
+let dodges=0;
+$('no').onclick=function(){$('ans').textContent=lines[dodges];dodges++;if(dodges>=lines.length){this.hidden=true;return}this.style.transform='translate('+(Math.random()*120-60)+'px,'+(Math.random()*100-50)+'px)'};
+$('yes').onclick=function(){$('ans').textContent='Correct answer. Mischief approved for 2027 ✅';pop(this);if(!calm)show(3)};
+const target=Date.parse('2027-01-01T00:00:00+02:00');
+function tick(){const el=$('count'),left=Math.ceil((target-Date.now())/1000);
+ if(left<=0){el.innerHTML='<strong>2027 is here 🎉</strong>Happy New Year from Pakistan to Egypt';return}
+ const p=n=>String(n).padStart(2,'0');el.innerHTML='<strong>'+p(Math.floor(left/3600))+':'+p(Math.floor(left%3600/60))+':'+p(left%60)+'</strong>until midnight in Egypt';setTimeout(tick,1000)}
+tick();
+</script>
+
+</body></html>
